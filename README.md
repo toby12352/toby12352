@@ -2,7 +2,7 @@
 
 Welcome to My Github!
 
-I'm Toby, born in **Myanmar** <img src="https://hatscripts.github.io/circle-flags/flags/mm.svg" width="15"> and currently living in **Oregon, US** <img src="https://hatscripts.github.io/circle-flags/flags/us.svg" width="15">.<br>
+I'm Toby, born in **Myanmar** <img src="https://hatscripts.github.io/circle-flags/flags/mm.svg" width="15"> and currently working as a freelance software engineer for small businesses.<br>
 Enjoy my github.
 
 My Personalities : Open-minded, Optimistic and Competitive
