@@ -1,4 +1,4 @@
-## Glad You Made It Here! 🥂 [Visit my Website](https://tobythaung.xyz/)
+## Glad You Made It Here! 🥂 [Visit My Personal Website](https://tobythaung.xyz/)
 
 Welcome to My Github!
 
