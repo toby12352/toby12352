@@ -1,4 +1,4 @@
-## Glad You Made It Here! 🥂
+## Glad You Made It Here! 🥂 Visit my [Website](https://tobythaung.xyz/)
 
 Welcome to My Github!
 
@@ -20,6 +20,3 @@ My Personalities : Open-minded, Optimistic and Competitive
 ### Tools
 
 [![My Skills](https://skillicons.dev/icons?i=aws,git,nodejs,mysql,docker,figma&theme=dark)](https://skillicons.dev)
-
-> [!TIP]
-> ### **Visit my [Website](https://tobythaung.xyz/) for more information**
